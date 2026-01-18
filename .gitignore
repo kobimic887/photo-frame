@@ -1,0 +1,25 @@
+# Xcode
+.DS_Store
+*.pbxuser
+*.xcuserdatad/
+xcuserdata/
+*.xcworkspace/
+DerivedData/
+Build/
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# App specific
+*.app
